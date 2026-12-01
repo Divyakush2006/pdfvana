@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1.7
 # ---------- 1. Processing engine + API ----------
 # Base images are pinned by digest; Dependabot proposes updates.
-FROM python:3.12-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64 AS engine
+FROM python:3.15-slim-bookworm@sha256:498829c717b1e59fc42f0e7865eafe4e04ca0f70a3769d4ae70ba218df54507c AS engine
 ARG TARGETARCH=amd64
 ARG PANDOC_VERSION=3.6.4
 # SHA-256 of the official release archives — the build fails if a download was tampered with.
